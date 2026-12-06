@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<title>Owner studio — CONVO JUGS</title><link rel="stylesheet" href="/owner.css">
+</head>
+<body>
+<header><a class="brand" href="/">CONVO JUGS CO.</a><div class="actions"><a href="/">View shop</a><button id="logout" class="secondary" type="button">Sign out</button></div></header>
+<main>
+<div class="intro"><div><div class="eyebrow">Private workspace</div><h1>Owner studio.</h1></div><p>Manage your products, orders, discounts and customer sign-ups.</p></div>
+<nav class="tabs" aria-label="Owner sections"><a href="#collection">Products</a><a href="#orders">Orders</a><a href="#promos">Discounts</a><a href="#customers">Customers</a></nav>
+<p id="status" class="status" role="status" aria-live="polite">Loading your store…</p>
+<section id="collection" class="section">
+<div class="intro"><h1>Products.</h1><p>Update product details, photos, options and shop visibility.</p></div>
+<div class="actions"><button id="add-product" type="button">Add product</button></div>
+<div id="new-product" hidden></div><div id="products"></div>
+</section>
+<section id="promos" class="section">
+<div class="intro"><h1>Discounts.</h1><p>Create and manage customer promo codes.</p></div>
+<form id="promo-form" class="panel">
+<div class="columns">
+<div><label for="promo-code">Discount code</label><input id="promo-code" name="code" maxlength="40" required></div>
+<div><label for="promo-kind">Discount type</label><select id="promo-kind" name="kind"><option value="percent">Percentage</option><option value="fixed">Fixed amount</option></select></div>
+</div>
+<label id="promo-amount-label" for="promo-amount">Percentage (%)</label><input id="promo-amount" name="amount" type="number" min="1" max="90" step="1" required>
+<div id="percent-chips" class="chips"><button type="button" data-percent="5" class="secondary">5%</button><button type="button" data-percent="10" class="secondary">10%</button><button type="button" data-percent="15" class="secondary">15%</button><button type="button" data-percent="20" class="secondary">20%</button></div>
+<div class="columns">
+<div><label for="promo-min">Minimum spend (NZD)</label><input id="promo-min" name="minSubtotal" type="number" min="0" step="0.01"></div>
+<div><label for="promo-max">Maximum uses</label><input id="promo-max" name="maxUses" type="number" min="1" step="1"></div>
+</div>
+<div class="columns"><div><label for="promo-start">Starts</label><input id="promo-start" name="startsAt" type="datetime-local"></div><div><label for="promo-end">Expires</label><input id="promo-end" name="expiresAt" type="datetime-local"></div></div>
+<label class="check"><input name="active" type="checkbox" checked>Active immediately</label>
+<div class="actions"><button type="submit">Create discount</button></div><p id="promo-form-status" class="status" role="status"></p>
+</form>
+<p id="promo-status" class="status" role="status"></p><div id="promo-list"></div>
+</section>
+<section id="customers" class="section">
+<div class="intro"><h1>Customers.</h1><p>View email sign-ups. Only export customers who agreed to marketing.</p></div>
+<div class="actions"><button id="export-subscribers" class="secondary" type="button">Export opted-in emails</button></div>
+<p id="subscriber-status" class="status" role="status"></p><div id="subscribers"></div>
+</section>
+</main>
+<script type="module" src="/owner.js"></script>
+</body></html>
