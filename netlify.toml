@@ -4,6 +4,18 @@
 [build.environment]
   NODE_VERSION = "24"
 
+[[redirects]]
+  from = "/owner"
+  to = "/owner-login.html"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/owner/"
+  to = "/owner-login.html"
+  status = 302
+  force = true
+
 [[headers]]
   for = "/owner*"
   [headers.values]
