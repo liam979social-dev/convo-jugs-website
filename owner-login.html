@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>Owner sign in — CONVO JUGS</title><link rel="stylesheet" href="/owner.css"></head><body>
+<header><a class="brand" href="/">CONVO JUGS CO.</a><a href="/">Back to shop</a></header>
+<main class="login"><div class="eyebrow">Private workspace</div><h1>Owner studio.</h1><p>Sign in with your owner email. Access is restricted to the store owner’s verified account.</p>
+<form id="loginForm" class="panel"><label for="email">Email address</label><input id="email" type="email" autocomplete="username" required><label for="password">Password</label><input id="password" type="password" autocomplete="current-password" required minlength="12"><div class="actions"><button type="submit">Sign in</button><button type="button" id="register" class="secondary">First time? Set up account</button><button type="button" id="recover" class="secondary">Reset password</button></div></form>
+<form id="resetForm" class="panel" hidden><h2>Set your password</h2><label for="newPassword">New password (at least 12 characters)</label><input id="newPassword" type="password" autocomplete="new-password" minlength="12" required><button style="margin-top:20px" type="submit">Save password</button></form>
+<p id="status" class="status" role="status" aria-live="polite"></p><p id="fallback" class="note">Loading secure sign-in…</p>
+</main><script type="module" src="/owner-login.js"></script></body></html>

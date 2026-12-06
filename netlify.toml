@@ -1,0 +1,18 @@
+[build]
+  publish = "."
+
+[build.environment]
+  NODE_VERSION = "24"
+
+[[headers]]
+  for = "/owner*"
+  [headers.values]
+    Cache-Control = "private, no-store"
+    X-Robots-Tag = "noindex, nofollow"
+    Referrer-Policy = "no-referrer"
+    X-Frame-Options = "DENY"
+
+[[headers]]
+  for = "/api/*"
+  [headers.values]
+    Cache-Control = "no-store"
